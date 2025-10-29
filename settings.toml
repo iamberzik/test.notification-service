@@ -1,0 +1,10 @@
+[default]
+APP.TITLE = 'Notification.Manager'
+APP.SHOW_DOCS = true
+APP.DOCS_PATH = '/docs'
+APP.ENVIRONMENT = 'local'
+
+SERVER.HOST = '0.0.0.0'
+SERVER.PORT = 8724
+
+OBSERVE.METRICS_PATH = '/metrics'
